@@ -15,7 +15,7 @@ dist/
 .coverage
 htmlcov/
 .ipynb_checkpoints
-artifacts/*.pkl
+# artifacts/*.pkl (Removed to allow models to be pushed to deployment)
 
 # React / Frontend
 frontend/node_modules/
