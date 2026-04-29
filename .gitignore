@@ -1,0 +1,28 @@
+# Python / Backend
+myenv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+build/
+dist/
+*.spec
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints
+artifacts/*.pkl
+
+# React / Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+# General
+.DS_Store
+.vscode/
